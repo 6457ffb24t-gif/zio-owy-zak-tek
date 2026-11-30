@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ziołowe Ukojenie - Gabinet Kosmetologiczny</title>
+<style>
+
+body {
+    background-color: #F7F5EF;
+    color: #53634F;
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+header {
+    background-color: #E8E9DF;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    color: #65775E;
+    font-size: 42px;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #9B8069;
+    font-style: italic;
+    font-size: 17px;
+}
+/* MENU GŁÓWNE */
+
+nav {
+    background-color: #71836D;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+/* EFEKT PO NAJECHANIU MYSZKĄ */
+
+nav a:hover {
+    background-color: #E9DFCE;
+    color: #53634F;
+    transform: translateY(-3px);
+}
+.logo img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+/* WYGLĄD STRONY GŁÓWNEJ */
+
+#glowna {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F7F5EF;
+}
+
+#glowna h2 {
+    color: #65775E;
+    font-size: 32px;
+}
+
+.powitanie {
+    color: #8A8175;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 20px auto 30px;
+}
+
+.przycisk {
+    display: inline-block;
+    background-color: #71836D;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.przycisk:hover {
+    background-color: #9B8069;
+    transform: translateY(-3px);
+}
+/* CENNIK */
+
+#cennik {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #E8E9DF;
+}
+
+#cennik h2 {
+    color: #65775E;
+    font-size: 32px;
+}
+
+.opis-cennika {
+    color: #8A8175;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 85%;
+    max-width: 800px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #71836D;
+    color: white;
+    padding: 16px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #D8D8CC;
+    color: #53634F;
+}
+
+tr:hover {
+    background-color: #F3F0E8;
+}
+/* OPIS ZABIEGÓW */
+
+#zabiegi {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F7F5EF;
+}
+
+#zabiegi h2 {
+    color: #65775E;
+    font-size: 32px;
+}
+
+.opis-zabiegow {
+    color: #8A8175;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.zabiegi-kontener {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.karta-zabiegu {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.karta-zabiegu:hover {
+    transform: translateY(-5px);
+}
+
+.karta-zabiegu h3 {
+    color: #71836D;
+    font-family: Georgia, serif;
+}
+
+.karta-zabiegu p {
+    color: #77736B;
+    line-height: 1.7;
+    font-size: 15px;
+}
+/* GALERIA */
+
+#galeria {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #E8E9DF;
+}
+
+#galeria h2 {
+    color: #65775E;
+    font-size: 32px;
+}
+
+.opis-galerii {
+    color: #8A8175;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.galeria-zdjec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.galeria-zdjec img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.galeria-zdjec img:hover {
+    transform: scale(1.05);
+}
+/* KONTAKT */
+
+#kontakt {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F7F5EF;
+}
+
+#kontakt h2 {
+    color: #65775E;
+    font-size: 32px;
+}
+
+.opis-kontaktu {
+    color: #8A8175;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.dane-kontaktowe {
+    background-color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.dane-kontaktowe p {
+    color: #71836D;
+    font-size: 17px;
+    margin: 20px;
+}
+
+.dane-kontaktowe a {
+    color: #9B8069;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dane-kontaktowe a:hover {
+    color: #53634F;
+    text-decoration: underline;
+}
+/* STOPKA */
+
+footer {
+    background-color: #71836D;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #F7F5EF;
+    line-height: 1.6;
+}
+/* DOPASOWANIE STRONY DO TELEFONÓW */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .logo img {
+        width: 110px;
+        height: 110px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px auto;
+    }
+
+    #glowna,
+    #cennik,
+    #zabiegi,
+    #galeria,
+    #kontakt {
+        padding: 35px 15px;
+    }
+
+    #glowna h2,
+    #cennik h2,
+    #zabiegi h2,
+    #galeria h2,
+    #kontakt h2 {
+        font-size: 26px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px 4px;
+    }
+
+    .karta-zabiegu {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .galeria-zdjec img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+</style>
+</head>
+
+<body>
+<!-- NAGŁÓWEK SALONU -->
+
+<header>
+
+    <div class="logo">
+
+        <img src="logo.jpg"
+alt="Zielone rośliny i naturalna zieleń">
+
+        <h1>Ziołowe Ukojenie</h1>
+
+        <p>GABINET KOSMETOLOGII NATURALNEJ</p>
+
+    </div>
+
+</header>
+<!-- MENU NAWIGACYJNE -->
+
+<nav>
+
+    <a href="#glowna">Strona główna</a>
+
+    <a href="#cennik">Cennik</a>
+
+    <a href="#zabiegi">Zabiegi i ich opis</a>
+
+    <a href="#galeria">Galeria</a>
+
+    <a href="#kontakt">Kontakt</a>
+
+</nav>
+    <p class="powitanie">
+        Odkryj naturalne piękno i harmonię.
+        Zapraszamy do świata relaksu, pielęgnacji
+        i kosmetologii inspirowanej naturą.
+    </p>
+
+    <a href="#zabiegi" class="przycisk">Poznaj nasze zabiegi</a>
+
+</section>
+
+<!-- CENNIK -->
+
+<section id="cennik">
+
+    <h2>Nasz cennik</h2>
+
+    <p class="opis-cennika">
+        Poznaj ofertę naszych zabiegów i wybierz pielęgnację
+        dopasowaną do swoich potrzeb.
+    </p>
+
+    <table>
+
+        <tr>
+            <th>Nazwa zabiegu</th>
+            <th>Czas trwania</th>
+            <th>Cena</th>
+        </tr>
+
+        <tr>
+            <td>Masaż relaksacyjny twarzy</td>
+            <td>30 minut</td>
+            <td>100 zł</td>
+        </tr>
+
+        <tr>
+            <td>Oczyszczanie twarzy</td>
+            <td>60 minut</td>
+            <td>150 zł</td>
+        </tr>
+
+        <tr>
+            <td>Peeling enzymatyczny</td>
+            <td>45 minut</td>
+            <td>120 zł</td>
+        </tr>
+
+        <tr>
+            <td>Masaż Kobido</td>
+            <td>60 minut</td>
+            <td>180 zł</td>
+        </tr>
+
+        <tr>
+            <td>Maseczka odżywcza</td>
+            <td>30 minut</td>
+            <td>80 zł</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ZABIEGI -->
+
+<section id="zabiegi">
+
+    <h2>Nasze zabiegi</h2>
+
+    <p class="opis-zabiegow">
+        Oferujemy pielęgnację inspirowaną naturą,
+        która łączy relaks z troską o skórę.
+    </p>
+
+    <div class="zabiegi-kontener">
+
+        <div class="karta-zabiegu">
+            <h3>Oczyszczanie twarzy</h3>
+            <p>
+                Zabieg pomagający usunąć zanieczyszczenia
+                i nadmiar sebum. Skóra staje się odświeżona
+                i gładka.
+            </p>
+        </div>
+
+        <div class="karta-zabiegu">
+            <h3>Masaż Kobido</h3>
+            <p>
+                Japoński masaż twarzy, który łączy techniki
+                relaksacyjne i liftingujące. Pomaga poprawić
+                wygląd i napięcie skóry.
+            </p>
+        </div>
+
+        <div class="karta-zabiegu">
+            <h3>Peeling enzymatyczny</h3>
+            <p>
+                Delikatne złuszczanie martwego naskórka
+                z wykorzystaniem enzymów. Pomaga wygładzić
+                i rozświetlić cerę.
+            </p>
+        </div>
+
+        <div class="karta-zabiegu">
+            <h3>Maseczka odżywcza</h3>
+            <p>
+                Pielęgnacja dostarczająca skórze składników
+                nawilżających i odżywczych.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+    <h2>Nasza galeria</h2>
+
+    <p class="opis-galerii">
+        Poznaj świat naturalnej pielęgnacji i chwile relaksu.
+    </p>
+
+    <div class="galeria-zdjec">
+
+        <img src="zdjecie1.jpg" alt="Oczyszczanie twarzy">
+
+        <img src="zdjecie2.jpg" alt="Kobido">
+
+        <img src="zdjecie3.jpg" alt="Peeling">
+
+        <img src="zdjecie4.jpg" alt="Maska">
+
+    </div>
+
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+
+    <h2>Skontaktuj się z nami</h2>
+
+    <p class="opis-kontaktu">
+        Zapraszamy do kontaktu i rezerwacji wizyt.
+        Chętnie odpowiemy na wszystkie pytania!
+    </p>
+
+    <div class="dane-kontaktowe">
+
+        <p>📧 E-mail:
+            <a href="mailto:kontakt@zioloweukojenie.pl">
+                kontakt@zioloweukojenie.pl
+            </a>
+        </p>
+
+        <p>📞 Telefon:
+            <a href="tel:+48123456789">
+                123 456 789
+            </a>
+        </p>
+
+        <p>📍 Adres:
+            <a href="https://www.google.com/maps/search/?api=1&query=Krakow"
+               target="_blank">
+                Zobacz lokalizację na mapie
+            </a>
+        </p>
+
+    </div>
+
+</section>
+</body>
+<!-- STOPKA -->
+
+<footer>
+
+    <h3>Ziołowe Ukojenie</h3>
+
+    <p>Naturalne piękno zaczyna się od pielęgnacji.</p>
+
+    <p>© 2026 Ziołowe Ukojenie. Wszystkie prawa zastrzeżone.</p>
+
+</footer>
+</html>
